@@ -1,81 +1,109 @@
-# Nestora
+# Nestora 🏡
+### Real Estate Listing and Property Management Platform
 
-Nestora is a full-stack real estate platform for the Indian market. Users can browse, list, and enquire about properties for sale or rent across Indian cities.
+**Live Application:** [Visit Nestora](https://nestora-client-one.vercel.app/)
 
-## Features
+Nestora is a full-stack real estate web application designed to make property discovery and management easier. Users can explore available properties, view detailed information, list their own properties, and schedule appointments for property visits.
 
-- Browse and search properties by city, locality, type, price, and bedrooms
-- Property detail page with image gallery and viewing appointment booking
-- User registration, login, and JWT-based authentication
-- Password reset via email (Nodemailer + Gmail SMTP)
-- Create, edit, and delete your own property listings
-- Upload up to 4 property images via ImageKit
-- Book viewing appointments as a guest or logged-in user
-- Dashboard to manage your listings and appointments
-- Property owners can view and update appointment statuses
+## ✨ Features
 
-## Tech Stack
+- **User Authentication:** Register, log in, and securely manage user accounts.
+- **Property Listings:** Browse available properties with images and detailed descriptions.
+- **Search & Filters:** Find properties based on different criteria.
+- **Property Management:** Add, update, and delete your own property listings.
+- **Image Uploads:** Upload and manage property images.
+- **Appointment Booking:** Schedule property visits and manage appointments.
+- **Password Recovery:** Reset forgotten passwords through email.
+- **Responsive Design:** Access the application across different screen sizes.
 
-**Frontend:** React, TypeScript, Vite, React Router, Axios, plain CSS  
-**Backend:** Node.js, Express.js, Mongoose, JWT, bcryptjs, Multer, ImageKit SDK, Nodemailer  
-**Database:** MongoDB Atlas  
-**Image Storage:** ImageKit  
-**Email:** Gmail SMTP via Nodemailer
+## 🛠️ Tech Stack
 
-## Project Structure
+| Frontend | Backend | Database & Services |
+|---|---|---|
+| React | Node.js | MongoDB Atlas |
+| TypeScript | Express.js | ImageKit |
+| Vite | REST API | Nodemailer |
+| CSS | JWT Authentication | Mongoose |
 
+## 📁 Project Structure
+
+```text
+Nestora/
+│
+├── client/
+│   ├── public/
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       ├── context/
+│       ├── services/
+│       └── ...
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── utils/
+│   └── server.js
+│
+├── package.json
+├── .gitignore
+└── README.md
 ```
-real-estate/
-├── client/           # React frontend (deploy to Vercel)
-│   ├── src/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── styles/
-│   └── vercel.json
-└── server/           # Express backend (deploy to Render)
-    ├── config/
-    ├── controllers/
-    ├── middleware/
-    ├── models/
-    ├── routes/
-    └── utils/
-```
 
-## Getting Started
+## ⚙️ Installation and Setup
+
+**1. Clone the repository**
 
 ```bash
-# Install all dependencies
-cd server && npm install
-cd ../client && npm install
-
-# Start backend (from server/)
-npm run dev
-
-# Start frontend (from client/)
-npm run dev
+git clone <repository-url>
+cd Nestora
 ```
 
-Seed sample properties:
+**2. Install backend dependencies**
+
 ```bash
-cd server && node utils/seed.js
+cd server
+npm install
 ```
 
-## Environment Variables
+**3. Install frontend dependencies**
 
-Copy `server/.env.example` → `server/.env` and fill in your values.  
-Copy `client/.env.example` → `client/.env`.
+```bash
+cd ../client
+npm install
+```
 
-## Deployment
+**4. Configure environment variables**
 
-- **Frontend:** Deploy `client/` to Vercel. Set `VITE_API_URL` to your backend URL.
-- **Backend:** Deploy `server/` to Render. Add all environment variables from `.env.example`.
+Create the required `.env` files using the provided `.env.example` files in the client and server directories.
 
-## Live Website
+Add the necessary database, authentication, image upload, email, and API configuration values.
 
-<!-- Add your Vercel URL here after deployment -->
+**5. Run the application**
 
-## GitHub Repository
+Start the backend and frontend in separate terminals using their respective npm scripts.
 
-<!-- Add your GitHub repository URL here -->
+## 🔐 Security
+
+- Passwords are hashed before storage.
+- JWT is used for authentication.
+- Protected routes restrict unauthorized access.
+- Environment variables are used for sensitive configuration.
+- API requests are protected with security middleware.
+
+## 🚀 Deployment
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+
+## 🎯 Project Objective
+
+The objective of Nestora is to build a practical real estate platform while gaining hands-on experience with React, Node.js, Express, MongoDB, REST APIs, authentication, third-party integrations, and full-stack application deployment.
+
+---
+
+**Nestora – Find a place that feels like home.**

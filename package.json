@@ -1,0 +1,11 @@
+{
+  "name": "nestora",
+  "version": "1.0.0",
+  "description": "Nestora full-stack real estate platform",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && node utils/seed.js"
+  }
+}
